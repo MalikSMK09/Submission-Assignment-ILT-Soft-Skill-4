@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Spotify - Mobile App Promotion</title>
+    <style>
+        @page {
+            size: A4 landscape;
+            margin: 0;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #1DB954;
+        }
+        .slide {
+            width: 297mm;
+            height: 210mm;
+            page-break-after: always;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+            box-sizing: border-box;
+            position: relative;
+            overflow: hidden;
+        }
+        .slide:last-child {
+            page-break-after: avoid;
+        }
+        
+        /* Slide 1: Title */
+        .slide-1 {
+            background: linear-gradient(135deg, #191414 0%, #282828 100%);
+            color: white;
+            text-align: center;
+        }
+        .slide-1 .logo {
+            font-size: 80px;
+            margin-bottom: 20px;
+        }
+        .slide-1 h1 {
+            font-size: 64px;
+            margin: 0;
+            color: #1DB954;
+        }
+        .slide-1 .subtitle {
+            font-size: 28px;
+            margin-top: 20px;
+            opacity: 0.9;
+        }
+        
+        /* Slide 2: Introduction */
+        .slide-2 {
+            background: white;
+            color: #191414;
+            text-align: left;
+            align-items: flex-start;
+        }
+        .slide-2 h2 {
+            font-size: 42px;
+            color: #191414;
+            border-bottom: 4px solid #1DB954;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        .slide-2 p {
+            font-size: 24px;
+            line-height: 1.6;
+            margin: 15px 0;
+        }
+        
+        /* Slide 3-8: Main Points */
+        .slide-content {
+            background: white;
+            color: #191414;
+            text-align: left;
+            align-items: flex-start;
+        }
+        .slide-content h2 {
+            font-size: 42px;
+            color: #191414;
+            border-bottom: 4px solid #1DB954;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            width: 100%;
+        }
+        .slide-content .feature-box {
+            display: flex;
+            align-items: flex-start;
+            margin: 20px 0;
+            padding: 20px;
+            background: #f8f8f8;
+            border-radius: 15px;
+            width: 100%;
+        }
+        .slide-content .feature-icon {
+            font-size: 50px;
+            margin-right: 25px;
+            color: #1DB954;
+            min-width: 70px;
+        }
+        .slide-content .feature-text h3 {
+            font-size: 28px;
+            margin: 0 0 10px 0;
+            color: #191414;
+        }
+        .slide-content .feature-text p {
+            font-size: 20px;
+            margin: 0;
+            line-height: 1.5;
+        }
+        
+        /* Slide with stats */
+        .slide-stats {
+            background: linear-gradient(135deg, #191414 0%, #282828 100%);
+            color: white;
+            text-align: center;
+            align-items: center;
+        }
+        .slide-stats h2 {
+            font-size: 42px;
+            border-bottom: 4px solid #1DB954;
+            padding-bottom: 10px;
+            margin-bottom: 40px;
+        }
+        .stats-grid {
+            display: flex;
+            justify-content: space-around;
+            width: 100%;
+        }
+        .stat-item {
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 60px;
+            font-weight: bold;
+            color: #1DB954;
+        }
+        .stat-label {
+            font-size: 22px;
+            margin-top: 10px;
+        }
+        
+        /* Conclusion slide */
+        .slide-conclusion {
+            background: linear-gradient(135deg, #1DB954 0%, #169c46 100%);
+            color: white;
+            text-align: center;
+            align-items: center;
+        }
+        .slide-conclusion h2 {
+            font-size: 48px;
+            margin-bottom: 30px;
+        }
+        .slide-conclusion p {
+            font-size: 28px;
+            line-height: 1.6;
+            max-width: 80%;
+        }
+        .cta-button {
+            margin-top: 40px;
+            padding: 20px 50px;
+            background: #191414;
+            color: white;
+            font-size: 24px;
+            border-radius: 50px;
+            display: inline-block;
+        }
+        
+        /* Additional styling */
+        .highlight {
+            color: #1DB954;
+            font-weight: bold;
+        }
+        ul {
+            font-size: 22px;
+            line-height: 1.8;
+        }
+        li {
+            margin: 12px 0;
+        }
+        
+        .slide-number {
+            position: absolute;
+            bottom: 20px;
+            right: 30px;
+            font-size: 18px;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Slide 1: Title -->
+<div class="slide slide-1">
+    <div class="logo">🎵</div>
+    <h1>SPOTIFY</h1>
+    <p class="subtitle">Dunia Musik di Ujung Jari Anda</p>
+    <p style="margin-top: 40px; opacity: 0.7;">Mobile Application Promotion</p>
+    <div class="slide-number">1</div>
+</div>
+
+<!-- Slide 2: Introduction -->
+<div class="slide slide-2">
+    <h2>📱 Introduction</h2>
+    <p>Spotify adalah aplikasi <strong>streaming musik digital</strong> yang memberikan akses ke jutaan lagu dari berbagai genre di seluruh dunia.</p>
+    <p>Didirikan pada tahun 2006 di Swedia, Spotify kini telah menjadi salah satu platform musik digital terbesar dengan lebih dari <strong>600 juta pengguna aktif</strong> di seluruh dunia.</p>
+    <p>Aplikasi ini tersedia di <strong>App Store</strong> dan <strong>Google Play Store</strong>, sehingga dapat digunakan oleh pengguna iOS dan Android.</p>
+    <div class="slide-number">2</div>
+</div>
+
+<!-- Slide 3: Target Market -->
+<div class="slide slide-content">
+    <h2>🎯 Target Pasar</h2>
+    <div class="feature-box">
+        <div class="feature-icon">👥</div>
+        <div class="feature-text">
+            <h3>Generasi Millennial & Gen Z</h3>
+            <p>Usia 18-35 tahun yang aktif menggunakan smartphone dan menyukai kemudahan akses musik digital</p>
+        </div>
+    </div>
+    <div class="feature-box">
+        <div class="feature-icon">🎧</div>
+        <div class="feature-text">
+            <h3>Penggemar Musik Aktif</h3>
+            <p>Orang yang mendengarkan musik setiap hari, baik saat bekerja, belajar, maupun bersantai</p>
+        </div>
+    </div>
+    <div class="feature-box">
+        <div class="feature-icon">📱</div>
+        <div class="feature-text">
+            <h3>Pengguna Smartphone</h3>
+            <p>Siapapun yang memiliki smartphone dan ingin menikmati musik favorit kapan saja dan di mana saja</p>
+        </div>
+    </div>
+    <div class="slide-number">3</div>
+</div>
+
+<!-- Slide 4: Fitur Utama 1 -->
+<div class="slide slide-content">
+    <h2>✨ Main Points - Fitur Utama</h2>
+    <div class="feature-box">
+        <div class="feature-icon">🎶</div>
+        <div class="feature-text">
+            <h3>Akses ke 100+ Juta Lagu</h3>
+            <p>Spotify menawarkan library musik terluas di dunia. Dari lagu-lagu hits terbaru hingga lagu-lagu klasik, semuanya bisa diakses hanya dengan satu sentuhan.</p>
+        </div>
+    </div>
+    <div class="feature-box">
+        <div class="feature-icon">📻</div>
+        <div class="feature-text">
+            <h3>Radio & Podcast</h3>
+            <p>Tidak hanya musik, Spotify juga menyediakan berbagai podcast edukasi, hiburan, dan berita dari kreator konten favorit Anda.</p>
+        </div>
+    </div>
+    <div class="slide-number">4</div>
+</div>
+
+<!-- Slide 5: Fitur Utama 2 -->
+<div class="slide slide-content">
+    <h2>✨ Main Points - Fitur Utama</h2>
+    <div class="feature-box">
+        <div class="feature-icon">🤖</div>
+        <div class="feature-text">
+            <h3>AI Playlist & Rekomendasi Cerdas</h3>
+            <p>Fitur AI Playlist menggunakan kecerdasan buatan untuk membuat playlist personal berdasarkan mood, aktivitas, dan preferensi musik Anda.</p>
+        </div>
+    </div>
+    <div class="feature-box">
+        <div class="feature-icon">📴</div>
+        <div class="feature-text">
+            <h3>Mode Offline</h3>
+            <p>Dengan Spotify Premium, Anda dapat mengunduh lagu favorit dan mendengarkannya tanpa koneksi internet - sempurna untuk perjalanan.</p>
+        </div>
+    </div>
+    <div class="slide-number">5</div>
+</div>
+
+<!-- Slide 6: User Experience -->
+<div class="slide slide-content">
+    <h2>💫 Main Points - User Experience</h2>
+    <div class="feature-box">
+        <div class="feature-icon">🔍</div>
+        <div class="feature-text">
+            <h3>Navigasi Mudah</h3>
+            <p>Antarmuka yang intuitif dan mudah digunakan. Temukan lagu, artis, atau playlist dengan cepat melalui fitur pencarian yang canggih.</p>
+        </div>
+    </div>
+    <div class="feature-box">
+        <div class="feature-icon">👥</div>
+        <div class="feature-text">
+            <h3>Fitur Social</h3>
+            <p>Bagikan lagu favorit ke teman, lihat apa yang sedang didengarkan teman, dan buat playlist bersama.</p>
+        </div>
+    </div>
+    <div class="slide-number">6</div>
+</div>
+
+<!-- Slide 7: Statistics -->
+<div class="slide slide-stats">
+    <h2>📊 Siapa yang Menggunakan Spotify?</h2>
+    <div class="stats-grid">
+        <div class="stat-item">
+            <div class="stat-number">600+</div>
+            <div class="stat-label">Juta Pengguna Aktif</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">260+</div>
+            <div class="stat-label">Juta Pengguna Premium</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">100+</div>
+            <div class="stat-label">Juta Lagu Tersedia</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">180+</div>
+            <div class="stat-label">Negara Terdapat</div>
+        </div>
+    </div>
+    <div class="slide-number">7</div>
+</div>
+
+<!-- Slide 8: Mengapa Memilih Spotify -->
+<div class="slide slide-content">
+    <h2>🌟 Main Points - Mengapa Memilih Spotify?</h2>
+    <ul>
+        <li><strong>Gratis untuk Semua:</strong> Versi gratis dengan fitur lengkap tersedia untuk semua pengguna</li>
+        <li><strong>Kualitas Audio Tinggi:</strong> Nikmati musik dengan kualitas audio superior hingga 320kbps</li>
+        <li><strong>Integrasi Multi-Device:</strong> Sinkronkan musik di smartphone, tablet, laptop, dan smart speaker</li>
+        <li><strong>Update Terus-Menerus:</strong> Fitur baru selalu ditambahkan untuk pengalaman terbaik</li>
+        <li><strong>Harga Terjangkau:</strong> Berlangganan Premium mulai dari Rp 54.990/bulan</li>
+    </ul>
+    <div class="slide-number">8</div>
+</div>
+
+<!-- Slide 9: Conclusion -->
+<div class="slide slide-conclusion">
+    <h2>🎉 Kesimpulan</h2>
+    <p>Spotify adalah pilihan tepat bagi Anda yang menginginkan <strong>kemudahan akses</strong> ke dunia musik tanpa batas.</p>
+    <p>Dengan fitur-fitur inovatif, kualitas audio terbaik, dan harga yang terjangkau, Spotify memberikan pengalaman mendengarkan musik yang tak tertandingi.</p>
+    <div class="cta-button">📲 Download Sekarang!</div>
+    <p style="margin-top: 30px; font-size: 20px;">Tersedia di App Store & Google Play Store</p>
+    <div class="slide-number">9</div>
+</div>
+
+<!-- Slide 10: Thank You -->
+<div class="slide slide-1">
+    <div class="logo" style="font-size: 60px;">🎵</div>
+    <h1 style="font-size: 56px;">TERIMA KASIH</h1>
+    <p class="subtitle">Nikmati Musik Tanpa Batas dengan Spotify</p>
+    <p style="margin-top: 40px; opacity: 0.7;">Disusun untuk: Submission ILT Soft Skill 4</p>
+    <div class="slide-number">10</div>
+</div>
+
+</body>
+</html>
